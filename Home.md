@@ -5,4 +5,5 @@ Le ESp32 Wroom32 a été testé avec l'IDE Visual Stidio Code Vsc et aussi en ut
 
 Peut etre testé avec le code du ficgier Dht22Demo.ino , dans Arduino IDE2 .
 Le pinout du board utilisé est celui ci dessous.
-https://github.com/dubser/Esp32-Projets/blob/main/esp32-devkitC-v4-38pins-pinout.png
+
+![](https://github.com/dubser/Esp32-Projets/blob/main/esp32-devkitC-v4-38pins-pinout.png)
